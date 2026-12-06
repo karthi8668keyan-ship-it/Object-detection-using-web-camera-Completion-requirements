@@ -55,7 +55,7 @@ https://github.com/ultralytics/ultralytics
 **Platform:** Anaconda + Jupyter Notebook only.
 
 ## Program 
-```
+```python,c
 import cv2
 import matplotlib.pyplot as plt
 from ultralytics import YOLO
