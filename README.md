@@ -102,7 +102,7 @@ cap.release()
 ```
 
 ## Output:
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/6d1b1729-2777-4c22-9a1e-5546f56320f9" />
+<img width="806" height="604" alt="image" src="https://github.com/user-attachments/assets/809d1304-d9d6-4ca7-85e5-82479e8b888a" />
 
 
 ## Result:
